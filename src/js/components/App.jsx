@@ -35,13 +35,13 @@ const App = () => {
         <Jumbotron /> 
         
         <div className="row">
-          {cards.map((item, index) => {
+          {cards.map((el, i) => {
             return (
               <Card 
-                key={index}
-                title={item.title} 
-                description={item.description} 
-                imageUrl={item.imageUrl} 
+                key={i}
+                title={el.title} 
+                description={el.description} 
+                imageUrl={el.imageUrl} 
               />
             );
           })}
